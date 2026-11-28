@@ -130,7 +130,7 @@ Your CV is never sold. You can delete your account at any time; its data is then
 
 **OpusCV es un editor de CV en línea con IA**: le dice qué falla en su CV y por qué, le ayuda a reformularlo y a cuantificarlo a partir de sus propias respuestas, sin inventar nada, y lo adapta a cada oferta de empleo. Análisis gratuito, sin registro.
 
-[Inicio](https://opuscv.tech/es/) · [Funciones](https://opuscv.tech/es/funciones/) · [Revisar CV gratis](https://opuscv.tech/es/revisar-cv/) · [Guías de CV](https://opuscv.tech/es/guias/) · [Ejemplos de CV](https://opuscv.tech/es/ejemplos-cv/) · [Ferias de empleo en España](https://opuscv.tech/es/ferias-de-empleo/) · [Precios](https://opuscv.tech/es/precios/) · [Preguntas frecuentes](https://opuscv.tech/es/faq/) · [Aplicación](https://app.opuscv.tech/?lang=es&ref=github-opuscv)
+[Inicio](https://opuscv.tech/es/) · [Funciones](https://opuscv.tech/es/funciones/) · [Revisar CV gratis](https://opuscv.tech/es/revisar-cv/) · [Guías de CV](https://opuscv.tech/es/guias/) · [Ejemplos de CV](https://opuscv.tech/es/ejemplos-cv/) · [Ferias de empleo en España](https://opuscv.tech/es/ferias-de-empleo/) · [Ejemplo de CV de dependienta](https://opuscv.tech/es/ejemplos-cv/dependienta/) · [Precios](https://opuscv.tech/es/precios/) · [Preguntas frecuentes](https://opuscv.tech/es/faq/) · [Aplicación](https://app.opuscv.tech/?lang=es&ref=github-opuscv)
 
 ## Deutsch
 
@@ -142,19 +142,19 @@ Your CV is never sold. You can delete your account at any time; its data is then
 
 **O OpusCV é um editor de CV online com IA**: diz o que falta no seu CV e porquê, ajuda a reescrevê-lo e a quantificá-lo a partir das suas próprias respostas, sem inventar nada, e adapta-o a cada oferta de emprego. Análise gratuita, sem registo.
 
-[Início](https://opuscv.tech/pt/) · [Funcionalidades](https://opuscv.tech/pt/funcionalidades/) · [Verificar o CV grátis](https://opuscv.tech/pt/verificar-cv/) · [Guias de CV](https://opuscv.tech/pt/guias/) · [Exemplos de CV](https://opuscv.tech/pt/exemplos-cv/) · [Feiras de emprego em Portugal](https://opuscv.tech/pt/feiras-de-emprego/) · [Preços](https://opuscv.tech/pt/precos/) · [Perguntas frequentes](https://opuscv.tech/pt/faq/) · [Aplicação](https://app.opuscv.tech/?lang=pt&ref=github-opuscv)
+[Início](https://opuscv.tech/pt/) · [Funcionalidades](https://opuscv.tech/pt/funcionalidades/) · [Verificar o CV grátis](https://opuscv.tech/pt/verificar-cv/) · [Guias de CV](https://opuscv.tech/pt/guias/) · [Exemplos de CV](https://opuscv.tech/pt/exemplos-cv/) · [Feiras de emprego em Portugal](https://opuscv.tech/pt/feiras-de-emprego/) · [Perfil profissional no CV: 30 exemplos](https://opuscv.tech/pt/guias/perfil-profissional-cv/) · [Preços](https://opuscv.tech/pt/precos/) · [Perguntas frequentes](https://opuscv.tech/pt/faq/) · [Aplicação](https://app.opuscv.tech/?lang=pt&ref=github-opuscv)
 
 ## Italiano
 
 **OpusCV è un editor di CV online con IA**: indica cosa non va nel tuo CV e perché, aiuta a riscriverlo e a quantificarlo partendo dalle tue risposte, senza inventare nulla, e lo adatta a ogni offerta di lavoro. Analisi gratuita, senza registrazione.
 
-[Home](https://opuscv.tech/it/) · [Funzionalità](https://opuscv.tech/it/funzionalita/) · [Verifica il CV gratis](https://opuscv.tech/it/verifica-cv/) · [Guide al CV](https://opuscv.tech/it/guide/) · [Esempi di CV](https://opuscv.tech/it/esempi-cv/) · [Fiere del lavoro in Italia](https://opuscv.tech/it/fiere-del-lavoro/) · [Prezzi](https://opuscv.tech/it/prezzi/) · [Domande frequenti](https://opuscv.tech/it/faq/) · [App](https://app.opuscv.tech/?lang=it&ref=github-opuscv)
+[Home](https://opuscv.tech/it/) · [Funzionalità](https://opuscv.tech/it/funzionalita/) · [Verifica il CV gratis](https://opuscv.tech/it/verifica-cv/) · [Guide al CV](https://opuscv.tech/it/guide/) · [Esempi di CV](https://opuscv.tech/it/esempi-cv/) · [Fiere del lavoro in Italia](https://opuscv.tech/it/fiere-del-lavoro/) · [Profilo professionale nel CV: 10 esempi](https://opuscv.tech/it/guide/profilo-professionale-cv/) · [Prezzi](https://opuscv.tech/it/prezzi/) · [Domande frequenti](https://opuscv.tech/it/faq/) · [App](https://app.opuscv.tech/?lang=it&ref=github-opuscv)
 
 ## Nederlands
 
 **OpusCV is een online cv-editor met AI**: hij laat zien wat er aan je cv ontbreekt en waarom, helpt het te herschrijven en met cijfers uit je eigen antwoorden te onderbouwen, zonder iets te verzinnen, en stemt het af op elke vacature. Gratis analyse, zonder registratie.
 
-[Home](https://opuscv.tech/nl/) · [Functies](https://opuscv.tech/nl/functies/) · [Cv gratis controleren](https://opuscv.tech/nl/cv-controleren/) · [Cv-gidsen](https://opuscv.tech/nl/gidsen/) · [Cv-voorbeelden](https://opuscv.tech/nl/cv-voorbeelden/) · [Banenbeurzen in Nederland](https://opuscv.tech/nl/banenbeurzen/) · [Prijzen](https://opuscv.tech/nl/prijzen/) · [Veelgestelde vragen](https://opuscv.tech/nl/faq/) · [App](https://app.opuscv.tech/?lang=nl&ref=github-opuscv)
+[Home](https://opuscv.tech/nl/) · [Functies](https://opuscv.tech/nl/functies/) · [Cv gratis controleren](https://opuscv.tech/nl/cv-controleren/) · [Cv-gidsen](https://opuscv.tech/nl/gidsen/) · [Cv-voorbeelden](https://opuscv.tech/nl/cv-voorbeelden/) · [Banenbeurzen in Nederland](https://opuscv.tech/nl/banenbeurzen/) · [Cv-voorbeeld HR-medewerker](https://opuscv.tech/nl/cv-voorbeelden/hr-medewerker/) · [Cv-voorbeeld boekhouder](https://opuscv.tech/nl/cv-voorbeelden/boekhouder/) · [Cv: een of twee pagina’s?](https://opuscv.tech/nl/gidsen/cv-een-of-twee-paginas/) · [Prijzen](https://opuscv.tech/nl/prijzen/) · [Veelgestelde vragen](https://opuscv.tech/nl/faq/) · [App](https://app.opuscv.tech/?lang=nl&ref=github-opuscv)
 
 ---
 
